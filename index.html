@@ -118,13 +118,12 @@
         .nav-logo-icon {
             width: 40px;
             height: 40px;
-            background: linear-gradient(135deg, var(--verde) 0%, var(--verde-deep) 100%);
             border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.3rem;
-            box-shadow: 0 4px 12px rgba(46,204,113,0.3);
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(42,125,192,0.3);
         }
 
         .nav-logo-text {
@@ -650,6 +649,62 @@
         .forwhom-card.card-purple .forwhom-title { color: #6D28D9; }
         .forwhom-card.card-pink .forwhom-title { color: #BE185D; }
 
+
+        /* ============ CONECTADOS SIN LLAMADAS (trabajo) ============ */
+        .hero-work {
+            display: flex; align-items: flex-start; gap: 12px;
+            max-width: 520px; margin: -16px 0 24px;
+            padding: 14px 18px; border-radius: 14px;
+            background: var(--azul-light); border: 2px solid rgba(59,130,246,0.25);
+            color: var(--gray-700); font-size: 1rem; line-height: 1.5;
+            animation: fadeUp 0.8s ease 0.3s both;
+        }
+        .hero-work-icon { font-size: 1.5rem; line-height: 1; }
+        .hero-work strong { color: var(--azul-deep); }
+        .hero-work a { color: var(--azul-deep); font-weight: 700; }
+
+        .work-section {
+            padding: 90px 24px;
+            background: linear-gradient(180deg, var(--azul-light) 0%, var(--white) 100%);
+        }
+        .work-section .section-label { color: var(--azul-deep); }
+        .work-section .section-header { margin-bottom: 48px; }
+        .work-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+        }
+        .work-card {
+            background: var(--white); border-radius: var(--radius); padding: 32px;
+            border: 2px solid rgba(59,130,246,0.15); box-shadow: var(--shadow-sm);
+            transition: all 0.4s ease;
+        }
+        .work-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: rgba(59,130,246,0.35); }
+        .work-icon {
+            width: 64px; height: 64px; border-radius: 18px; background: var(--azul-light);
+            display: flex; align-items: center; justify-content: center; font-size: 1.9rem; margin-bottom: 18px;
+        }
+        .work-title { font-size: 1.2rem; font-weight: 800; color: var(--azul-deep); margin-bottom: 8px; }
+        .work-desc { font-size: 1rem; color: var(--gray-700); line-height: 1.6; }
+        .work-flow {
+            margin: 40px auto 0; max-width: 900px;
+            display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+        }
+        .work-step {
+            background: var(--white); border-radius: 999px; padding: 12px 20px;
+            box-shadow: var(--shadow-md); font-weight: 700; color: var(--gray-900); font-size: 0.98rem;
+        }
+        .work-step.ok { background: var(--verde-light); color: var(--verde-deep); }
+        .work-arrow { color: var(--gray-400); font-size: 1.3rem; font-weight: 700; }
+        .work-note {
+            text-align: center; margin: 24px auto 0; max-width: 640px;
+            color: var(--gray-500); font-size: 1rem; line-height: 1.6;
+        }
+        @media (max-width: 900px) {
+            .work-grid { grid-template-columns: 1fr; }
+            .hero-work { margin: 0 auto 24px; text-align: left; }
+            .work-arrow { transform: rotate(90deg); }
+            .work-flow { flex-direction: column; }
+        }
+
         /* ============ HOW IT WORKS ============ */
         .how-section {
             padding: 100px 24px;
@@ -1078,12 +1133,11 @@
         .footer-logo-icon {
             width: 36px;
             height: 36px;
-            background: linear-gradient(135deg, var(--verde) 0%, var(--verde-deep) 100%);
             border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.1rem;
+            overflow: hidden;
         }
 
         .footer-text {
@@ -1951,7 +2005,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav id="navbar">
         <div class="nav-inner">
             <a href="#inicio" class="nav-logo">
-                <div class="nav-logo-icon">💚</div>
+                <div class="nav-logo-icon"><svg viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Logo de AiVamos"><defs><linearGradient id="aivLogoNav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C9BE0"/><stop offset="1" stop-color="#2A7DC0"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#aivLogoNav)"/><path d="M16 80 C 30 44, 37 18, 50 18 C 62 18, 68 52, 76 78 L 91 20" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 60 H 55" stroke="#E6F0FA" stroke-width="7.5" stroke-linecap="round"/></svg></div>
                 <span class="nav-logo-text">AiVamos</span>
             </a>
             <div class="nav-links">
@@ -1982,6 +2036,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     Un check-in diario, recordatorios de medicación y alertas familiares. 
                     Diseñada para que cualquier persona la use sin ayuda.
                 </p>
+
+                <div class="hero-work">
+                    <span class="hero-work-icon">💼</span>
+                    <span><strong>¿En una reunión, con un cliente o dando clase?</strong> Sabrás que tu ser querido está bien sin hacer ni una llamada. <a href="#sin-llamadas">Ver cómo</a></span>
+                </div>
 
                <p style="
     font-weight: 700;
@@ -2069,6 +2128,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         
+    </section>
+
+    <!-- CONECTADOS SIN LLAMADAS (momentos de trabajo) -->
+    <section class="work-section" id="sin-llamadas">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-label">Conectados también en el trabajo</span>
+                <h2 class="section-title">Cuando no puedes llamar, sigues sabiendo que está bien</h2>
+                <p class="section-subtitle">Hay momentos en los que el trabajo no nos deja usar el móvil ni hacer llamadas. Con AiVamos, tu ser querido pulsa un botón y tú lo sabes al momento. Sin llamadas.</p>
+            </div>
+            <div class="work-grid reveal">
+                <div class="work-card">
+                    <div class="work-icon">💼</div>
+                    <h3 class="work-title">En una reunión de trabajo</h3>
+                    <p class="work-desc">No puedes salir a llamar. Un vistazo a la notificación y sabes que hoy está bien.</p>
+                </div>
+                <div class="work-card">
+                    <div class="work-icon">🤝</div>
+                    <h3 class="work-title">Con un cliente</h3>
+                    <p class="work-desc">Mientras atiendes, AiVamos te avisa de que ha pulsado «Hoy estoy bien». Sin interrumpir a nadie.</p>
+                </div>
+                <div class="work-card">
+                    <div class="work-icon">👩‍🏫</div>
+                    <h3 class="work-title">Dando clase</h3>
+                    <p class="work-desc">El móvil en silencio y tú, tranquilo: el aviso te espera al terminar la clase.</p>
+                </div>
+            </div>
+            <div class="work-flow reveal">
+                <span class="work-step">👵 Pulsa «Hoy estoy bien»</span>
+                <span class="work-arrow">→</span>
+                <span class="work-step">📲 Te llega el aviso</span>
+                <span class="work-arrow">→</span>
+                <span class="work-step ok">✅ Sigues con tu trabajo, tranquilo</span>
+            </div>
+            <p class="work-note reveal">Y si un día no lo pulsa, AiVamos te avisa para que puedas llamar en cuanto termines.</p>
+        </div>
     </section>
 
     <!-- FOR WHOM SECTION (replaces emotional quote) -->
@@ -2562,7 +2657,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <footer>
         <div class="footer-inner">
             <div class="footer-brand">
-                <div class="footer-logo-icon">💚</div>
+                <div class="footer-logo-icon"><svg viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Logo de AiVamos"><defs><linearGradient id="aivLogoFooter" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C9BE0"/><stop offset="1" stop-color="#2A7DC0"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#aivLogoFooter)"/><path d="M16 80 C 30 44, 37 18, 50 18 C 62 18, 68 52, 76 78 L 91 20" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 60 H 55" stroke="#E6F0FA" stroke-width="7.5" stroke-linecap="round"/></svg></div>
                  <span class="store-badge-name">AiVamos</span>
             </div>
             <div class="footer-links">
