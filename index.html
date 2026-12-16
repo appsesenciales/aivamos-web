@@ -186,6 +186,15 @@
             transition: all 0.3s;
         }
 
+        /* Menú en una sola línea con 8 enlaces */
+        .nav-links { gap: 20px; }
+        .nav-links a { white-space: nowrap; font-size: 0.92rem; }
+
+        @media (max-width: 1200px) {
+            .nav-links { display: none; }
+            .nav-mobile-toggle { display: block; }
+        }
+
         /* ============ HERO ============ */
         .hero {
             min-height: 100vh;
@@ -1010,6 +1019,134 @@
         .proof-role {
             font-size: 0.85rem;
             color: var(--gray-400);
+        }
+
+        /* ============ PRENSA ============ */
+        .press-section {
+            padding: 100px 24px;
+            background: var(--warm-50);
+        }
+
+        .press-section .section-header { margin-bottom: 40px; }
+
+        .press-carousel { position: relative; }
+
+        .press-track {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+            padding: 12px 4px 28px;
+            border-radius: var(--radius);
+        }
+
+        .press-track::-webkit-scrollbar { display: none; }
+
+        .press-track:focus-visible,
+        .press-card:focus-visible,
+        .press-arrow:focus-visible {
+            outline: 3px solid var(--azul-deep);
+            outline-offset: 2px;
+        }
+
+        .press-item {
+            flex: 0 0 calc((100% - 48px) / 3);
+            scroll-snap-align: start;
+            display: flex;
+        }
+
+        .press-card {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius);
+            padding: 28px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .press-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .press-source {
+            font-weight: 800;
+            font-size: 1.05rem;
+            color: var(--verde-deep);
+        }
+
+        .press-date {
+            font-size: 0.9rem;
+            color: var(--gray-500);
+            margin: 2px 0 16px;
+        }
+
+        .press-title {
+            font-family: 'DM Serif Display', serif;
+            font-weight: 400;
+            font-size: 1.35rem;
+            line-height: 1.3;
+            color: var(--gray-900);
+            margin-bottom: 12px;
+        }
+
+        .press-text {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--gray-700);
+            margin-bottom: 20px;
+        }
+
+        .press-more {
+            margin-top: auto;
+            font-weight: 700;
+            color: var(--azul-deep);
+        }
+
+        .press-controls {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .press-arrow {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            border: 1px solid var(--gray-300);
+            background: var(--white);
+            color: var(--gray-900);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s, opacity 0.2s;
+        }
+
+        .press-arrow:hover:not(:disabled) { background: var(--verde-light); }
+        .press-arrow:disabled { opacity: 0.35; cursor: default; }
+
+        @media (max-width: 960px) {
+            .press-item { flex-basis: calc((100% - 24px) / 2); }
+        }
+
+        @media (max-width: 600px) {
+            .press-section { padding: 80px 16px; }
+            .press-track { gap: 16px; }
+            .press-item { flex-basis: 86%; }
+            .press-card { padding: 24px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .press-track { scroll-behavior: auto; }
+            .press-card { transition: none; }
         }
 
         /* ============ STORY ============ */
@@ -2017,6 +2154,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <a href="#funcionalidades">Funcionalidades</a>
                 <a href="#tutoriales">Aprende a usarme</a>
                 <a href="#ayuntamientos">Ayuntamientos</a>
+                <a href="#prensa">Prensa</a>
                 <a href="#historia">Nuestra historia</a>
                 <a href="#descargar" class="nav-cta">Descargar gratis</a>
             </div>
@@ -2369,6 +2507,82 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <p class="proof-role">Familiar · Sevilla</p>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRENSA: para añadir una noticia, copia un <li class="press-item"> y cambia enlace, medio, fecha, titular y texto -->
+    <section class="press-section" id="prensa">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-label">Prensa</span>
+                <h2 class="section-title">Han hablado de AiVamos</h2>
+            </div>
+            <div class="press-carousel reveal">
+                <ul class="press-track" id="pressTrack" tabindex="0" aria-label="Noticias sobre AiVamos">
+                    <li class="press-item">
+                        <a class="press-card" href="https://cadenaser.com/andalucia/2026/12/14/aivamos-la-aplicacion-gratuita-con-sello-lucentino-que-facilita-el-seguimiento-de-mayores-y-dependientes-ser-lucena/" target="_blank" rel="noopener">
+                            <span class="press-source">Cadena SER · SER Lucena</span>
+                            <time class="press-date" datetime="2026-12-14">14 de diciembre de 2026</time>
+                            <h3 class="press-title">AiVamos, la aplicación gratuita con sello lucentino que facilita el seguimiento de mayores y dependientes</h3>
+                            <p class="press-text">Reportaje dedicado a la app y a cómo funciona su aviso diario.</p>
+                            <span class="press-more">Leer la noticia ↗</span>
+                        </a>
+                    </li>
+                    <li class="press-item">
+                        <a class="press-card" href="https://www.tvcentroandalucia.com/articulo/sociedad/lucena-reune-mayores-cuidadores-acercarles-recursos-soledad/20261210192645020344.html" target="_blank" rel="noopener">
+                            <span class="press-source">TV Centro Andalucía</span>
+                            <time class="press-date" datetime="2026-12-10">10 de diciembre de 2026</time>
+                            <h3 class="press-title">Lucena reúne a mayores y cuidadores para acercarles los recursos contra la soledad</h3>
+                            <p class="press-text">Explica cómo AiVamos ayuda a la familia a saber cuándo conviene llamar.</p>
+                            <span class="press-more">Leer la noticia ↗</span>
+                        </a>
+                    </li>
+                    <li class="press-item">
+                        <a class="press-card" href="https://lucena.es/encuentro-de-mayores-2026/" target="_blank" rel="noopener">
+                            <span class="press-source">Ayuntamiento de Lucena</span>
+                            <time class="press-date" datetime="2026-12-10">10 de diciembre de 2026</time>
+                            <h3 class="press-title">Lucena celebra su jornada de convivencia y atención a las personas mayores</h3>
+                            <p class="press-text">Crónica municipal del IX Encuentro de Mayores, donde presentamos AiVamos.</p>
+                            <span class="press-more">Leer la noticia ↗</span>
+                        </a>
+                    </li>
+                    <li class="press-item">
+                        <a class="press-card" href="https://www.lavozdelasubbetica.es/subbetica/lucena/lucena-celebra-jornada-convivencia-atencion-personas-mayores/20261210154635047048.html" target="_blank" rel="noopener">
+                            <span class="press-source">La Voz de la Subbética</span>
+                            <time class="press-date" datetime="2026-12-10">10 de diciembre de 2026</time>
+                            <h3 class="press-title">Lucena celebra su jornada de convivencia y atención a las personas mayores</h3>
+                            <p class="press-text">La presentación de AiVamos, entre las charlas del encuentro.</p>
+                            <span class="press-more">Leer la noticia ↗</span>
+                        </a>
+                    </li>
+                    <li class="press-item">
+                        <a class="press-card" href="https://glamourlucena.es/la-casa-de-los-mora-acoge-la-jornada-del-ix-encuentro-de-mayores/" target="_blank" rel="noopener">
+                            <span class="press-source">Glamour Lucena</span>
+                            <time class="press-date" datetime="2026-12-10">10 de diciembre de 2026</time>
+                            <h3 class="press-title">La Casa de los Mora acoge la jornada del IX Encuentro de Mayores</h3>
+                            <p class="press-text">AiVamos, entre las herramientas tecnológicas para el cuidado de los mayores.</p>
+                            <span class="press-more">Leer la noticia ↗</span>
+                        </a>
+                    </li>
+                    <li class="press-item">
+                        <a class="press-card" href="https://www.lucenahoy.com/ocio/ix-encuentro-mayores-lucena-abordara-soledad-deseada-recursos-mejorar-bienestar/20261206105726175142.html" target="_blank" rel="noopener">
+                            <span class="press-source">Lucena Hoy</span>
+                            <time class="press-date" datetime="2026-12-06">6 de diciembre de 2026</time>
+                            <h3 class="press-title">El IX Encuentro de Mayores de Lucena abordará la soledad no deseada y los recursos para mejorar el bienestar</h3>
+                            <p class="press-text">Avance del programa del encuentro, con AiVamos entre las ponencias.</p>
+                            <span class="press-more">Leer la noticia ↗</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="press-controls">
+                    <button type="button" class="press-arrow" id="pressPrev" aria-label="Noticias anteriores" aria-controls="pressTrack">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <button type="button" class="press-arrow" id="pressNext" aria-label="Noticias siguientes" aria-controls="pressTrack">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
                 </div>
             </div>
         </div>
@@ -2730,6 +2944,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 }
             });
         });
+
+        // Carrusel de prensa
+        (function () {
+            const track = document.getElementById('pressTrack');
+            const prev = document.getElementById('pressPrev');
+            const next = document.getElementById('pressNext');
+            if (!track || !prev || !next) return;
+
+            const paso = () => {
+                const items = track.querySelectorAll('.press-item');
+                return items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : track.clientWidth;
+            };
+            const actualizar = () => {
+                const max = track.scrollWidth - track.clientWidth;
+                prev.disabled = track.scrollLeft <= 8;
+                next.disabled = track.scrollLeft >= max - 8;
+            };
+
+            prev.addEventListener('click', () => track.scrollBy({ left: -paso() }));
+            next.addEventListener('click', () => track.scrollBy({ left: paso() }));
+            track.addEventListener('scroll', actualizar, { passive: true });
+            window.addEventListener('resize', actualizar);
+            actualizar();
+        })();
 
         // Copiar email de colaboradores al portapapeles
         function copyCollabEmail(e) {
