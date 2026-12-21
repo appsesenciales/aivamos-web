@@ -964,63 +964,6 @@
             font-size: 1.2rem;
         }
 
-        /* ============ SOCIAL PROOF ============ */
-        .proof-section {
-            padding: 100px 24px;
-            background: var(--gray-100);
-        }
-
-        .proof-cards {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
-
-        .proof-card {
-            background: var(--white);
-            border-radius: var(--radius);
-            padding: 36px;
-        }
-
-        .proof-quote {
-            font-size: 1.1rem;
-            color: var(--gray-700);
-            line-height: 1.7;
-            margin-bottom: 24px;
-            font-style: italic;
-        }
-
-        .proof-author {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .proof-avatar {
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.4rem;
-        }
-
-        .proof-avatar.green { background: var(--verde-light); }
-        .proof-avatar.blue { background: var(--azul-light); }
-        .proof-avatar.orange { background: var(--naranja-light); }
-
-        .proof-name {
-            font-weight: 700;
-            color: var(--gray-900);
-            font-size: 0.95rem;
-        }
-
-        .proof-role {
-            font-size: 0.85rem;
-            color: var(--gray-400);
-        }
-
         /* ============ PRENSA ============ */
         .press-section {
             padding: 100px 24px;
@@ -1348,10 +1291,6 @@
             }
 
             .profiles-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .proof-cards {
                 grid-template-columns: 1fr;
             }
 
@@ -2470,48 +2409,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </section>
 
-    <!-- SOCIAL PROOF -->
-    <section class="proof-section">
-        <div class="section-inner">
-            <div class="section-header reveal">
-                <span class="section-label">Historias reales</span>
-                <h2 class="section-title">Familias más tranquilas</h2>
-            </div>
-            <div class="proof-cards">
-                <div class="proof-card reveal">
-                    <p class="proof-quote">«Mi madre vive sola en el pueblo. Ahora cada mañana me llega su check-in y respiro tranquila. Es como un "buenos días" digital.»</p>
-                    <div class="proof-author">
-                        <div class="proof-avatar blue">👩</div>
-                        <div>
-                            <p class="proof-name">Laura M.</p>
-                            <p class="proof-role">Familiar · Madrid</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="proof-card reveal">
-                    <p class="proof-quote">«Solo tengo que tocar un botón por la mañana. Mis hijos saben que estoy bien y no me llaman a cada rato. Todos contentos.»</p>
-                    <div class="proof-author">
-                        <div class="proof-avatar green">👴</div>
-                        <div>
-                            <p class="proof-name">Antonio R.</p>
-                            <p class="proof-role">Ser querido · Córdoba</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="proof-card reveal">
-                    <p class="proof-quote">«Le configuré los recordatorios de medicación a mi padre. No se ha saltado una pastilla desde que usa la app.»</p>
-                    <div class="proof-author">
-                        <div class="proof-avatar orange">👨</div>
-                        <div>
-                            <p class="proof-name">Carlos G.</p>
-                            <p class="proof-role">Familiar · Sevilla</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- PRENSA: para añadir una noticia, copia un <li class="press-item"> y cambia enlace, medio, fecha, titular y texto -->
     <section class="press-section" id="prensa">
         <div class="section-inner">
@@ -2612,17 +2509,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <p style="font-weight: 800; color: var(--gray-900);">Alberto Lamarca Rosales</p>
                         <p style="font-size: 0.9rem; color: var(--gray-500);">Creador de AiVamos · Profesor de FP de Informática</p>
                     </div>
-                </div>
-            </div>
-
-            <!-- 100% GRATUITA -->
-            <div class="reveal" style="max-width: 600px; margin: 48px auto 0; text-align: center; background: var(--white); border-radius: var(--radius); padding: 44px; border: 2px solid var(--gray-200); box-shadow: var(--shadow-md);">
-                <div style="font-size: 3rem; margin-bottom: 12px;">🆓</div>
-                <h3 style="font-family: 'DM Serif Display', serif; font-size: 2.2rem; color: var(--gray-900); margin-bottom: 8px;">100% gratuita</h3>
-                <p style="font-size: 1.1rem; color: var(--gray-500); margin-bottom: 24px; line-height: 1.6;">Sin pagos y sin letra pequeña. La tranquilidad de tu familia no debería tener barreras económicas.</p>
-                <div style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; font-size: 0.95rem; color: var(--gray-700);">
-                    <span style="display: flex; align-items: center; gap: 6px;"><span style="color: var(--verde); font-weight: 800;">✓</span> Sin costes ocultos</span>
-                    <span style="display: flex; align-items: center; gap: 6px;"><span style="color: var(--verde); font-weight: 800;">✓</span> Android e iPhone</span>
                 </div>
             </div>
         </div>
