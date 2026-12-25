@@ -145,7 +145,6 @@
         .footer-links a:hover { color: var(--white); }
 
         @media (max-width: 760px) {
-            .nav-links a:not(.nav-cta) { display: none; }
             h1 { font-size: 2rem; }
             h2 { font-size: 1.5rem; }
             .entradilla { font-size: 1.12rem; }
@@ -158,6 +157,15 @@
         .tabla thead th:nth-child(3) { background: var(--verde-deep); }
         .tabla td:first-child { font-weight: 600; color: var(--gray-900); width: 26%; }
         .tabla tr:last-child td { border-bottom: none; }
+        .nav-inner { position: relative; }
+        .nav-mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .nav-mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--gray-800); margin: 6px 0; border-radius: 2px; }
+        @media (max-width: 860px) {
+            .nav-mobile-toggle { display: block; }
+            .nav-links { display: none; position: absolute; top: calc(100% + 12px); left: -24px; right: -24px; flex-direction: column; gap: 18px; padding: 24px; background: rgba(255,251,245,0.98); border-radius: 0 0 20px 20px; box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
+            .nav-links.abierto { display: flex; }
+            .nav-links a { font-size: 1.05rem; }
+        }
     </style>
 </head>
 <body>
@@ -169,11 +177,16 @@
                 <div class="nav-logo-icon"><svg viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Logo de AiVamos"><defs><linearGradient id="aivLogoNav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C9BE0"/><stop offset="1" stop-color="#2A7DC0"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#aivLogoNav)"/><path d="M16 80 C 30 44, 37 18, 50 18 C 62 18, 68 52, 76 78 L 91 20" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 60 H 55" stroke="#E6F0FA" stroke-width="7.5" stroke-linecap="round"/></svg></div>
                 <span class="nav-logo-text">AiVamos</span>
             </a>
-            <div class="nav-links">
+            <div class="nav-links" id="navLinks">
                 <a href="/">Inicio</a>
+                <a href="/#como-funciona">Cómo funciona</a>
                 <a href="/guias/">Guías para familias</a>
+                <a href="/#ayuntamientos">Ayuntamientos</a>
                 <a href="/#descargar" class="nav-cta">Descargar gratis</a>
             </div>
+            <button class="nav-mobile-toggle" onclick="toggleMenu()" aria-label="Menú" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </nav>
 
@@ -271,5 +284,13 @@
             </div>
         </div>
     </footer>
+<script>
+    function toggleMenu() {
+        var m = document.getElementById('navLinks');
+        var b = document.querySelector('.nav-mobile-toggle');
+        var abierto = m.classList.toggle('abierto');
+        b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    }
+</script>
 </body>
 </html>
