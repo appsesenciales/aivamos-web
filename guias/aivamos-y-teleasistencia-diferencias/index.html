@@ -1,1 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Gestión de consentimiento de cookies (antes que GTM) -->
+    <script type="text/javascript" charset="UTF-8" src="//cdn.cookie-script.com/s/7a35c0848f7f1bdc58b813e996bdb4de.js"></script>
 
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NP33HB7H');</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AiVamos y teleasistencia: diferencias y por qué se complementan | AiVamos</title>
+    <meta name="description" content="Qué diferencia hay entre la teleasistencia y una app de aviso diario como AiVamos, para quién es cada una y por qué funcionan mejor juntas.">
+    <link rel="canonical" href="https://aivamos.es/guias/aivamos-y-teleasistencia-diferencias/">
+    <meta property="og:title" content="AiVamos y teleasistencia: diferencias y por qué se complementan">
+    <meta property="og:description" content="Qué hace cada una, para quién es y por qué funcionan mejor juntas.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://aivamos.es/guias/aivamos-y-teleasistencia-diferencias/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232A7DC0'/%3E%3Cpath d='M16 80 C 30 44, 37 18, 50 18 C 62 18, 68 52, 76 78 L 91 20' fill='none' stroke='%23fff' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M30 60 H 55' stroke='%23E6F0FA' stroke-width='7.5' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "AiVamos y teleasistencia: diferencias y por qué se complementan",
+      "description": "Qué diferencia hay entre la teleasistencia y una app de aviso diario como AiVamos, para quién es cada una y por qué funcionan mejor juntas.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "inLanguage": "es",
+      "author": { "@type": "Person", "name": "Alberto Lamarca Rosales" },
+      "publisher": { "@type": "Organization", "name": "AiVamos", "url": "https://aivamos.es/" },
+      "mainEntityOfPage": "https://aivamos.es/guias/aivamos-y-teleasistencia-diferencias/"
+    }
+    </script>
+
+    <style>
+        :root {
+            --verde: #2ECC71; --verde-deep: #1B9E4B; --verde-light: #E8FAF0;
+            --azul: #3B82F6; --azul-deep: #2563EB; --azul-light: #EFF6FF;
+            --naranja: #F59E0B; --naranja-light: #FFF7ED;
+            --warm-50: #FFFBF5; --warm-100: #FFF5E8;
+            --gray-900: #1C1917; --gray-800: #292524; --gray-700: #44403C;
+            --gray-500: #78716C; --gray-400: #A8A29E; --gray-200: #E7E5E4;
+            --white: #FFFFFF; --radius: 20px; --radius-sm: 12px;
+            --shadow-sm: 0 1px 3px rgba(28,25,23,0.06);
+            --shadow-md: 0 4px 20px rgba(28,25,23,0.08);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 16px; }
+        body {
+            font-family: 'DM Sans', sans-serif; color: var(--gray-800);
+            background: var(--warm-50); -webkit-font-smoothing: antialiased;
+        }
+
+        /* ═══ NAV ═══ */
+        nav {
+            position: sticky; top: 0; z-index: 100; padding: 12px 24px;
+            background: rgba(255,251,245,0.94); backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--gray-900); }
+        .nav-logo-icon { width: 40px; height: 40px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(42,125,192,0.3); }
+        .nav-logo-text { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px; }
+        .nav-links { display: flex; align-items: center; gap: 24px; }
+        .nav-links a { text-decoration: none; color: var(--gray-700); font-weight: 500; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--verde-deep); }
+        .nav-cta { background: var(--gray-900); color: var(--white) !important; padding: 10px 22px; border-radius: 50px; font-weight: 600 !important; }
+
+        /* ═══ ARTÍCULO ═══ */
+        .articulo { max-width: 720px; margin: 0 auto; padding: 40px 24px 72px; }
+        .migas { font-size: 0.9rem; color: var(--gray-500); margin-bottom: 24px; }
+        .migas a { color: var(--gray-500); }
+        .etiqueta {
+            display: inline-block; background: var(--verde-light); color: var(--verde-deep);
+            font-weight: 600; font-size: 0.85rem; padding: 6px 14px; border-radius: 50px; margin-bottom: 18px;
+        }
+        h1 {
+            font-family: 'DM Serif Display', serif; font-weight: 400; color: var(--gray-900);
+            font-size: 2.6rem; line-height: 1.15; margin-bottom: 16px; letter-spacing: -0.5px;
+        }
+        .autor { color: var(--gray-500); font-size: 0.95rem; margin-bottom: 32px; }
+        .entradilla { font-size: 1.25rem; line-height: 1.6; color: var(--gray-700); margin-bottom: 32px; }
+        h2 {
+            font-family: 'DM Serif Display', serif; font-weight: 400; color: var(--gray-900);
+            font-size: 1.8rem; line-height: 1.2; margin: 44px 0 14px;
+        }
+        h3 { font-size: 1.15rem; color: var(--gray-900); margin: 26px 0 8px; }
+        p, li { font-size: 1.12rem; line-height: 1.75; }
+        p { margin-bottom: 16px; }
+        ul, ol { padding-left: 24px; margin-bottom: 18px; }
+        li { margin-bottom: 8px; }
+        a { color: var(--azul-deep); }
+        strong { color: var(--gray-900); }
+
+        .aviso {
+            background: var(--naranja-light); border-left: 4px solid var(--naranja);
+            border-radius: var(--radius-sm); padding: 18px 20px; margin: 24px 0;
+        }
+        .aviso p:last-child { margin-bottom: 0; }
+
+        .pasos { list-style: none; padding: 0; counter-reset: paso; }
+        .pasos li {
+            counter-increment: paso; position: relative; padding: 16px 18px 16px 62px;
+            background: var(--white); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); margin-bottom: 12px;
+        }
+        .pasos li::before {
+            content: counter(paso); position: absolute; left: 16px; top: 16px; width: 32px; height: 32px;
+            border-radius: 50%; background: var(--verde); color: var(--white); font-weight: 700;
+            display: flex; align-items: center; justify-content: center;
+        }
+
+        .cta-app {
+            background: linear-gradient(135deg, var(--verde-light), var(--azul-light));
+            border-radius: var(--radius); padding: 32px 28px; margin: 48px 0 24px; text-align: center;
+            box-shadow: var(--shadow-md);
+        }
+        .cta-app h2 { margin-top: 0; }
+        .cta-app p { color: var(--gray-700); }
+        .botones { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+        .boton {
+            display: inline-block; text-decoration: none; font-weight: 600; padding: 14px 26px;
+            border-radius: 50px; background: var(--gray-900); color: var(--white); font-size: 1rem;
+        }
+        .boton:hover { opacity: 0.9; }
+        .boton.secundario { background: var(--white); color: var(--gray-900); border: 1px solid var(--gray-200); }
+
+        .nota-final { font-size: 0.95rem; color: var(--gray-500); border-top: 1px solid var(--gray-200); padding-top: 20px; margin-top: 40px; }
+        .nota-final p { font-size: 0.95rem; }
+
+        /* ═══ PIE ═══ */
+        footer { padding: 48px 24px; background: var(--gray-900); color: var(--gray-400); }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+        .footer-brand { display: flex; align-items: center; gap: 10px; color: var(--white); font-weight: 700; }
+        .footer-logo-icon { width: 36px; height: 36px; border-radius: 10px; overflow: hidden; }
+        .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+        .footer-links a { color: var(--gray-400); text-decoration: none; font-size: 0.9rem; }
+        .footer-links a:hover { color: var(--white); }
+
+        @media (max-width: 760px) {
+            .nav-links a:not(.nav-cta) { display: none; }
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.5rem; }
+            .entradilla { font-size: 1.12rem; }
+            p, li { font-size: 1.06rem; }
+        }
+        .tabla-wrap { overflow-x: auto; margin: 8px 0 24px; }
+        .tabla { width: 100%; border-collapse: collapse; background: var(--white); border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow-sm); font-size: 1rem; }
+        .tabla th, .tabla td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--gray-200); line-height: 1.5; }
+        .tabla thead th { background: var(--gray-900); color: var(--white); font-weight: 600; }
+        .tabla thead th:nth-child(3) { background: var(--verde-deep); }
+        .tabla td:first-child { font-weight: 600; color: var(--gray-900); width: 26%; }
+        .tabla tr:last-child td { border-bottom: none; }
+    </style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NP33HB7H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">
+                <div class="nav-logo-icon"><svg viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Logo de AiVamos"><defs><linearGradient id="aivLogoNav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C9BE0"/><stop offset="1" stop-color="#2A7DC0"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#aivLogoNav)"/><path d="M16 80 C 30 44, 37 18, 50 18 C 62 18, 68 52, 76 78 L 91 20" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 60 H 55" stroke="#E6F0FA" stroke-width="7.5" stroke-linecap="round"/></svg></div>
+                <span class="nav-logo-text">AiVamos</span>
+            </a>
+            <div class="nav-links">
+                <a href="/">Inicio</a>
+                <a href="/guias/">Guías para familias</a>
+                <a href="/#descargar" class="nav-cta">Descargar gratis</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="articulo">
+        <p class="migas"><a href="/">Inicio</a> › <a href="/guias/">Guías para familias</a></p>
+        <span class="etiqueta">Guía para familias</span>
+
+        <h1>AiVamos y teleasistencia: diferencias y por qué se complementan</h1>
+        <p class="autor">Por Alberto Lamarca Rosales, profesor de Informática en Lucena (Córdoba) y creador de AiVamos · 25 de diciembre de 2026</p>
+
+        <p class="entradilla">Cuando presento AiVamos, una de las preguntas más frecuentes es: «¿Esto es como la teleasistencia?». La respuesta corta es que no: son cosas distintas que se complementan. Aquí explico en qué se diferencian y cuándo conviene cada una.</p>
+
+        <h2>La diferencia en una frase</h2>
+        <p><strong>La teleasistencia responde cuando la persona pide ayuda.</strong> <strong>AiVamos avisa a la familia cuando la persona no da señales.</strong> Una actúa ante la emergencia; la otra crea un hábito diario de contacto que detecta el silencio.</p>
+
+        <h2>Qué es la teleasistencia</h2>
+        <p>Es un servicio, normalmente público, que conecta a la persona con una central atendida por profesionales las 24 horas. La persona lleva un botón en una pulsera o un colgante y, si se cae o se encuentra mal, lo pulsa. La central habla con ella por un aparato en casa y moviliza a la familia, a un vecino con llaves o a los servicios de emergencia.</p>
+        <p>Se solicita a través de los Servicios Sociales del ayuntamiento o de la comunidad autónoma. Los requisitos y el coste dependen de cada lugar y de la situación de la persona.</p>
+
+        <h2>Qué es AiVamos</h2>
+        <p>Es una app gratuita para el móvil. La persona que vive sola pulsa cada día un botón grande, «Hoy estoy bien», a la hora acordada, y su familia o sus amigos lo ven al momento. <strong>Si un día no lo pulsa en el plazo configurado, ellos reciben un aviso</strong> para llamarla o acercarse. No hay central ni profesionales detrás: la red es la familia.</p>
+
+        <h2>Comparación</h2>
+        <div class="tabla-wrap">
+        <table class="tabla">
+            <thead>
+                <tr><th></th><th>Teleasistencia</th><th>AiVamos</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Para qué sirve</td><td>Pedir ayuda ante una emergencia</td><td>Contacto diario y aviso si no hay señal</td></tr>
+                <tr><td>Quién actúa</td><td>Una central con profesionales, 24 horas</td><td>La familia o los amigos</td></tr>
+                <tr><td>Cómo se activa</td><td>La persona pulsa el botón cuando necesita ayuda</td><td>Salta el aviso si la persona no pulsa «Hoy estoy bien»</td></tr>
+                <tr><td>Si la persona no puede pulsar</td><td>La central no se entera, salvo modalidades con detectores</td><td>La familia recibe el aviso al pasar el plazo</td></tr>
+                <tr><td>Dispositivo</td><td>Pulsera o colgante y aparato en casa</td><td>El móvil de la persona y de la familia</td></tr>
+                <tr><td>Cómo se consigue</td><td>Solicitud en Servicios Sociales</td><td>Se descarga gratis en Google Play o App Store</td></tr>
+                <tr><td>Extras</td><td>Llamadas de seguimiento, según el servicio</td><td>Recordatorios de medicación y citas, «¿Estás bien?» al momento y «Llámame cuando puedas»</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h2>Por qué funcionan mejor juntas</h2>
+        <p>Cada una cubre el punto débil de la otra:</p>
+        <ul>
+            <li><strong>La teleasistencia depende de que la persona pulse el botón.</strong> Si se lo ha quitado para ducharse o dormir, o no puede pulsarlo, puede pasar tiempo hasta que alguien se entere. Con AiVamos, si ese día no llega el «Hoy estoy bien», la familia recibe un aviso.</li>
+            <li><strong>AiVamos no tiene profesionales ni respuesta inmediata.</strong> Ante una caída o un malestar, la teleasistencia moviliza ayuda al momento.</li>
+            <li><strong>La teleasistencia habla con la persona; AiVamos la acerca a su familia.</strong> El gesto diario, el «Visto por» y los recordatorios para llamar mantienen el contacto con los suyos, que es lo que muchas personas mayores echan de menos.</li>
+        </ul>
+
+        <h2>¿Cuál necesita tu familiar?</h2>
+        <h3>Teleasistencia, y conviene sumar AiVamos</h3>
+        <p>Si tiene riesgo de caídas, problemas de salud que pueden dar sustos o está en situación de dependencia, pide la teleasistencia en los Servicios Sociales de su ayuntamiento. AiVamos puede sumarse para el contacto diario con la familia.</p>
+        <h3>AiVamos puede ser suficiente por ahora</h3>
+        <p>Si se maneja bien, vive sola y todavía no necesita teleasistencia o no cumple los requisitos, AiVamos da tranquilidad a la familia con un gesto al día. Si su situación cambia, es el momento de pedir la teleasistencia.</p>
+
+        <div class="aviso">
+            <p><strong>Ante una emergencia, llama al 112.</strong> Ni la teleasistencia ni AiVamos sustituyen a los servicios de emergencia.</p>
+        </div>
+
+        <h2>Para ayuntamientos y Servicios Sociales</h2>
+        <p>AiVamos puede ayudar a llegar a personas mayores que todavía no tienen teleasistencia: las que viven solas y se manejan bien, pero cuyas familias quieren estar tranquilas. Si trabajas en un ayuntamiento y quieres conocerla, puedes ver la información para entidades en <a href="/#ayuntamientos">aivamos.es</a>.</p>
+
+        <div class="cta-app">
+            <h2>Pruébala gratis con tu familia</h2>
+            <p>AiVamos es gratuita, para Android e iPhone. Se configura en un par de minutos, mejor con los dos móviles juntos.</p>
+            <div class="botones">
+                <a class="boton" href="https://play.google.com/store/apps/details?id=com.aivamos.app">Descargar en Google Play</a>
+                <a class="boton" href="https://apps.apple.com/es/app/aivamos/id6759918853">Descargar en App Store</a>
+            </div>
+            <div class="botones">
+                <a class="boton secundario" href="/#tutoriales">Ver los vídeos de cómo se usa</a>
+            </div>
+        </div>
+
+        <h2>Otras guías para familias</h2>
+        <ul>
+            <li><a href="/guias/saber-si-mi-madre-esta-bien/">Cómo saber si tu madre que vive sola está bien cada día</a></li>
+            <li><a href="/guias/mi-padre-vive-solo-no-contesta-telefono/">Mi padre vive solo y no contesta al teléfono</a></li>
+            <li><a href="/guias/hijo-estudia-fuera-universidad/">Mi hijo se va a estudiar fuera</a></li>
+            <li><a href="/guias/cuidar-padres-a-distancia/">Cuidar a tus padres a distancia</a></li>
+            <li><a href="/guias/mayores-no-olvidar-medicacion/">Ayudar a no olvidar la medicación</a></li>
+            <li><a href="/guias/vivir-solo-sin-familia-amigos/">Vivir solo sin familia: cuidaros entre amigos</a></li>
+        </ul>
+
+        <div class="nota-final">
+            <p>Esta guía ofrece consejos generales y no sustituye la valoración de profesionales sanitarios o de Servicios Sociales. ¿Tienes alguna sugerencia? Escríbeme a <a href="mailto:apps.esenciales@gmail.com">apps.esenciales@gmail.com</a>.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo-icon"><svg viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Logo de AiVamos"><defs><linearGradient id="aivLogoFooter" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C9BE0"/><stop offset="1" stop-color="#2A7DC0"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#aivLogoFooter)"/><path d="M16 80 C 30 44, 37 18, 50 18 C 62 18, 68 52, 76 78 L 91 20" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 60 H 55" stroke="#E6F0FA" stroke-width="7.5" stroke-linecap="round"/></svg></div>
+                <span>AiVamos</span>
+            </div>
+            <div class="footer-links">
+                <a href="/guias/">Guías para familias</a>
+                <a href="https://sites.google.com/view/polticaprivacidadappaivamos/inicio" target="_blank" rel="noopener">Política de privacidad</a>
+                <a href="mailto:apps.esenciales@gmail.com">Contacto</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
